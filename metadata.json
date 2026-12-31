@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Việc",
+  "description": "Ứng dụng ghi việc cần làm gọn nhẹ bằng Kotlin và Jetpack Compose, lưu dữ liệu cục bộ bằng Room, giao diện tiếng Việt Material 3 xanh dương.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

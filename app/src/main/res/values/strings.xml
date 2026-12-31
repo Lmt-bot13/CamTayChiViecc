@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Sổ Việc</string>
+    <string name="header_subtitle_all_done">Đã xong hết rồi!</string>
+    <string name="header_subtitle_empty">Bắt đầu ngày mới ngăn nắp</string>
+    <string name="header_remaining_format">Còn %1$d việc chưa xong</string>
+    <string name="header_progress_format">%1$d/%2$d hoàn thành</string>
+
+    <string name="input_placeholder">Nhập việc cần làm…</string>
+    <string name="input_error_empty">Vui lòng nhập nội dung việc cần làm</string>
+    <string name="action_add">Thêm</string>
+    <string name="action_delete_cd">Xóa việc</string>
+    <string name="action_clear_input_cd">Xóa nội dung nhập</string>
+    <string name="action_info_cd">Thông tin ứng dụng</string>
+    <string name="action_undo">Hoàn tác</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_mark_complete_cd">Đánh dấu hoàn thành</string>
+    <string name="action_mark_incomplete_cd">Đánh dấu chưa hoàn thành</string>
+
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_active">Chưa xong</string>
+    <string name="filter_completed">Đã xong</string>
+
+    <string name="empty_all_title">Chưa có việc nào</string>
+    <string name="empty_all_desc">Hãy nhập việc cần làm ở phía trên và nhấn \"Thêm\" để bắt đầu ghi chú.</string>
+    <string name="empty_active_title">Không còn việc chưa xong</string>
+    <string name="empty_active_desc">Bạn đã hoàn thành tất cả các việc trong danh sách. Tuyệt vời!</string>
+    <string name="empty_completed_title">Chưa có việc nào đã xong</string>
+    <string name="empty_completed_desc">Đánh dấu vào ô vuông cạnh công việc khi bạn hoàn tất.</string>
+    <string name="empty_illustration_cd">Minh họa sổ tay ghi chép công việc</string>
+
+    <string name="snackbar_task_added">Đã thêm việc mới</string>
+    <string name="snackbar_task_deleted">Đã xóa \"%1$s\"</string>
+    <string name="time_today_format">Hôm nay • %1$s</string>
+    <string name="time_yesterday_format">Hôm qua • %1$s</string>
+
+    <string name="about_title">Giới thiệu Sổ Việc</string>
+    <string name="about_description">Ứng dụng ghi chú công việc cần làm gọn nhẹ, hoạt động hoàn toàn ngoại tuyến và lưu trữ an toàn trên thiết bị.</string>
+    <string name="about_version_label">Phiên bản</string>
+    <string name="about_version_value">1.0</string>
+    <string name="about_author_label">Tác giả</string>
+    <string name="about_author_name">Lưu Minh Trí</string>
+    <string name="about_student_id_label">MSSV</string>
+    <string name="about_student_id_value">K235480106104</string>
+    <string name="about_class_label">Lớp</string>
+    <string name="about_class_value">K59KTP.K01</string>
+</resources>
