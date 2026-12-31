@@ -6,7 +6,7 @@ Lưu Minh Trí - K235480106104 - K59KTP.K01
 Làm app ghi việc cần làm: thêm, đánh dấu xong, xóa, lọc, lưu trên máy. Giao diện tiếng Việt.
 
 ## 2. Xây dựng prompt
-Em dùng Claude để làm rõ ý tưởng và viết prompt.
+
 
 <img width="773" height="838" alt="{A7E56005-4965-4F66-9DCB-F585D2038310}" src="https://github.com/user-attachments/assets/6c3f6698-c747-4ff3-8da6-0cb7fb5d608b" />
 
