@@ -8,7 +8,8 @@ Làm app ghi việc cần làm: thêm, đánh dấu xong, xóa, lọc, lưu trê
 ## 2. Xây dựng prompt
 Em dùng Claude để làm rõ ý tưởng và viết prompt.
 
-<img src="images/01-y-tuong-prompt.png" width="600">
+<img width="773" height="838" alt="{A7E56005-4965-4F66-9DCB-F585D2038310}" src="https://github.com/user-attachments/assets/6c3f6698-c747-4ff3-8da6-0cb7fb5d608b" />
+
 
 Prompt cuối cùng dùng trong AI Studio:
 
@@ -29,22 +30,23 @@ Tạo thêm file README.md giới thiệu dự án và tác giả: Lưu Minh Tr�
 ## 3. Sinh mã nguồn bằng Google AI Studio
 Em dán prompt vào AI Studio, sau đó tải mã nguồn về dạng ZIP.
 
-<img src="images/02-aistudio-sinh-code.png" width="600">
+<img width="1917" height="1018" alt="image" src="https://github.com/user-attachments/assets/b8e6f6f3-7b85-4b20-9b8b-b7b77aefa515" />
+
 
 ## 4. Đưa mã nguồn lên GitHub
 Em dùng lệnh git trong CMD để push lên GitHub.
 
-<img src="images/03-push-github.png" width="600">
+<img width="922" height="289" alt="image" src="https://github.com/user-attachments/assets/ee5b909f-b934-4463-aa2d-798d097db225" />
+
 
 ## 5. Biên dịch bằng Android Studio
-Bản ZIP thiếu file debug.keystore. Với sự hỗ trợ của Claude, em sửa app/build.gradle.kts để chỉ dùng file này khi nó tồn tại.
+<img width="1920" height="1080" alt="{1EDFCCF4-AADF-499D-BE67-892D1B2DEABC}" src="https://github.com/user-attachments/assets/d8c98550-27ee-4f1b-85e1-31e1f3ebd7ca" />
 
-<img src="images/04-android-studio-build.png" width="600">
 
 ## 6. Chạy thử
-Thiết bị chạy thử: (điền tên điện thoại hoặc máy ảo)
+Thiết bị chạy thử:
 
-<img src="images/05-app-chay-tren-dien-thoai.png" width="600">
+<img width="1920" height="1080" alt="{9D4C9EBB-3757-4A1A-910A-5E031DA9E525}" src="https://github.com/user-attachments/assets/ddc3f90d-d4b2-4d92-b103-8216f597ea42" />
 
-## 7. Khó khăn
-Máy ảo có lúc báo "already running" nên không chạy được app. (Điền cách bạn đã xử lý)
+
+
